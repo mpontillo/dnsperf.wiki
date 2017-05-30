@@ -4,6 +4,8 @@ This repository hosts the unofficial snap for `dnsperf`.
 
     sudo snap install --devmode --beta dnsperf
 
+This should work on any recent release of Ubuntu; I'm running Ubuntu 16.04 "Xenial".
+
 (Note: If you have logged in with `snap login`, `sudo` is not required.)
 
 ## Bugs
