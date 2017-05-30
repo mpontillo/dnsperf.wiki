@@ -1,5 +1,3 @@
-# `dnsperf` snap
-
 This repository hosts the unofficial snap for `dnsperf`.
 
 ## Installation
@@ -7,6 +5,10 @@ This repository hosts the unofficial snap for `dnsperf`.
     sudo snap install --devmode --beta dnsperf
 
 (Note: If you have logged in with `snap login`, `sudo` is not required.)
+
+## Bugs
+
+Bugs in the snap [should be reported here](https://github.com/mpontillo/dnsperf/issues) (in my fork of the repository) since the snap is not maintained by [Nominum](https://github.com/nominum/).
 
 ## Contributing
 
