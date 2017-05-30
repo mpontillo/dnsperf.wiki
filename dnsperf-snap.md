@@ -13,3 +13,9 @@ Bugs in the snap [should be reported here](https://github.com/mpontillo/dnsperf/
 ## Contributing
 
 [This pull request](https://github.com/nominum/dnsperf/pull/1) has some information of what else can be done to make this snap better.
+
+### Builds
+
+Builds are performed using [build.snapcraft.io](https://build.snapcraft.io/) from this repository; what you see is what you get.
+
+If you want to do a local build of the snap, simply run `snapcraft` after cloning this repository. Edit the `snap/snapcraft.yaml` file to make changes.
